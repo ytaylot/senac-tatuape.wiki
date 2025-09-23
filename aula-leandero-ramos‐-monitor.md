@@ -1,4 +1,4 @@
-## paineis # ## 
+## paineis  
 tn= imagem paia, lavadona, mas mais htz + fps tbm
 
 va= melhor contraste, maior parte das vezes painel curvo, mas n necessário
