@@ -38,6 +38,8 @@ R=led (sinal omega)
 Vali= 5V
 	
 ///////////////////////
+
+
 atc
 u=5v
 i= 3a
