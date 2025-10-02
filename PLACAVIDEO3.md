@@ -98,3 +98,26 @@ Gabinete Gamer Pure Power Aura, Mid Tower, Vidro Temperado, MATX, Sem Fonte, Sem
 https://www.terabyteshop.com.br/produto/34260/gabinete-gamer-pure-power-aqua-mid-tower-vidro-temperado-m-atx-sem-fonte-sem-fan-branco-pp-cs-aqmawsf
  
 total: 8.089,19
+
+
+# memória ram/ ddr4 ou 5
+---
+
+
+[CL-Memoria-tabela.txt](https://github.com/user-attachments/files/22667255/CL-Memoria-tabela.txt)
+
+
+
+---
+
+
+memoria ram= memoria de trabalho
+dualchannel= dobra a velocidade de leitura
+cl= timing (quanto menor melhor) latwncia
+o que importa é o principal
+16/18 é um bom timing
+20 pra cima nao é
+16 p baixo é melhor
+
+ddr5= a partir de 600 mhz cl 30-32
+ddr4= cl entre 14 e 18 são bons
