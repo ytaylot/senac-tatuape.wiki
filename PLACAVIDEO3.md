@@ -121,3 +121,25 @@ o que importa é o principal
 
 ddr5= a partir de 600 mhz cl 30-32
 ddr4= cl entre 14 e 18 são bons
+
+
+# ssd/hd
+
+desfragmentador de disco - nao usar no ssd, só se usa no hd
+unidade de estado sólido= ssd
+ mtbf= tempo mediuo entre as falhas é uma métrica usada para a confiabilidade
+tbw= mede a quantidade de dados que podem ser gravados antes dos ssd/hd se degradas
+pessoas que jogam nao coisam tanto o ssd
+crystal disc info= mostra iformações do ssd, saude, etc
+hd n tem tbw
+nand flash 
+slc= mais cara, mais usada em servidores
+mlc= caras
+tlc=  mais comuns
+qlc=mais baratas
+quanto mais caro, maior a vida util
+
+# fonte
+NAO SE ECONOMIZA EM FONTE
+
+pfc ativo
