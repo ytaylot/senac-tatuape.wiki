@@ -141,5 +141,15 @@ quanto mais caro, maior a vida util
 
 # fonte
 NAO SE ECONOMIZA EM FONTE
+nao comprar fonte sem certificação 
 
 pfc ativo
+ certificação
+fse+ - selo certificação
+80 plus é a mais comum  e é mais simples de conseguir a certificação
+cybenetics - selo certificação - maus rigorosa para a certificação
+psu= fonte
+ 
+quanto maior a voltagem menos barulho (110/220)
+ripple= barulho
+
