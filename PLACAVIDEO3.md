@@ -11,9 +11,9 @@ sempre vai ter gargalo, só não pode ser muito grande gargalo ruim pode gerar u
 https://pc-builds.com/
  
 ##pc pra jogo competitivo
- 
-Processador AMD Ryzen 7 7700 3.8GHz (5.3GHz Turbo), 8-Cores 16-Threads, AM5, Com Cooler AMD Wraith Prism
-https://www.terabyteshop.com.br/produto/23411/processador-amd-ryzen-7-7700-38ghz-53ghz-turbo-8-cores-16-threads-am5-com-cooler-amd-wraith-prism-100-100000592box?gad_source=1&gad_campaignid=16783206230&gbraid=0AAAAADm8AXQoA1sx6PKUytUIDfaNoUP8R&gclid=Cj0KCQjwovPGBhDxARIsAFhgkwSbqDWWboCzOiyWsOaZ795u9c7jJOhyzawIVxRksjpYzxxu2rc0hzQaAun_EALw_wcB
+ Processador AMD Ryzen 7 8700F, 4.1GHz (5.0GHz Turbo), 8-Cores 16-Threads, AM5, Com Cooler AMD Wraith Stealth
+
+https://www.terabyteshop.com.br/produto/28769/processador-amd-ryzen-7-8700f-41ghz-50ghz-turbo-8-cores-16-threads-am5-com-cooler-amd-wraith-stealth-100-100001590box
  
  
  
@@ -21,23 +21,27 @@ Placa Mãe MSI PRO B650M-P, Chipset B650, AMD AM5, M-ATX, DDR5
 https://www.terabyteshop.com.br/produto/34206/placa-mae-msi-pro-b650m-p-chipset-b650-amd-am5-m-atx-ddr5-911-7e28-001-m?gad_source=1&gad_campaignid=16084448635&gbraid=0AAAAADm8AXTc4zxihhUNrxRBTPgQJM29V&gclid=Cj0KCQjwovPGBhDxARIsAFhgkwQ70h_8QyBsia-Jo0A1R6yXWdRfm1rdPNEY1B4ZBFaox04XZucQ_5kaAuCtEALw_wcB
  
  
-2x Memória DDR5 Kingston Fury Beast EXPO, 16GB, 5200Mhz, Black
-https://www./terabyteshop.com.br/produto/24344/memoria-ddr5-kingston-fury-beast-expo-16gb-5200mhz-black-kf552c36bbe-16?gad_source=1&gad_campaignid=16148027731&gbraid=0AAAAADm8AXRprGnqll6IuMtPlXgPaN-3V&gclid=Cj0KCQjwovPGBhDxARIsAFhgkwT7sIaKW1A0u6fkgu-bZ9NoQpGjdzP7AuYegI9Bjp4RVEnIVSN2rEsaAhc3EALw_wcB
+2x Memória DDR5 Kingston Fury SuperFrame EXPO, 8GB, 5600MHz, Black, KF556C36BBE-8CLLB
+https://www.terabyteshop.com.br/produto/36547/memoria-ddr5-kingston-fury-superframe-expo-8gb-5600mhz-black-kf556c36bbe-8cllb 
  
+Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Gaming OC, 8GB, GDDR7, DLSS, Ray Tracing
+https://www.terabyteshop.com.br/produto/36814/placa-de-video-msi-nvidia-geforce-rtx-5060-gaming-oc-8gb-gddr7-dlss-ray-tracing-912-v537-023
  
-Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ventus 2X OC, 8GB, GDDR7, DLSS, Ray Tracing
-https://www.terabyteshop.com.br//produto/36248/placa-de-video-msi-nvidia-geforce-rtx-5060-ventus-2x-oc-8gb-gddr7-dlss-ray-tracing-912-v537-002?srsltid=AfmBOorsDZP21e8EkS_3Zxl9mESqcM_5cHVTXS7uJJHUiibumeqaKTLY
- 
-2x SSD Adata SU650 512GB, Sata III, Leitura 520MBs e Gravação 450MBs
-https://www.terabyteshop.com.br/produto/24213/ssd-adata-su650-512gb-sata-iii-leitura-520mbs-e-gravacao-450mbs-asu650ss-512gt-r?srsltid=AfmBOop63Kw1NVwnjCAQdBCUONoPHUveg6FIY2w1QujhoQOhmvPIZ6Tf
- 
-Fonte One Power, 650W, PFC Ativo, Black, MP-650-OPASW
-https://www.terabyteshop.com.br/produto/27221/fonte-one-power-650w-pfc-ativo-black-mp-650-opasw?srsltid=AfmBOopd2Km_GHrZBIYHwKQ7VSTCdSu_Kzuy0wIZ9cDIvHIrQfdysNTr
+SSD Adata Legend 710, 512GB, M.2 2280 NVMe Leitura 2.400MBs, Gravação 1.600MBs
+https://www.terabyteshop.com.br/produto/25640/ssd-adata-legend-710-512gb-m2-2280-nvme-leitura-2400mbs-gravacao-1600mbs-aleg-710-512gcs
+SSD Adata SU650 512GB, Sata III, Leitura 520MBs e Gravação 450MBs
+
+ SSD Adata SU650 512GB, Sata III, Leitura 520MBs e Gravação 450MBs
+https://www.terabyteshop.com.br/produto/24213/ssd-adata-su650-512gb-sata-iii-leitura-520mbs-e-gravacao-450mbs-asu650ss-512gt-r
+
+Fonte Gamemax GX700, 700W, 80 Plus Gold, PFC Ativo, Black, GX700WBKPSS7710BR
+https://www.terabyteshop.com.br/produto/26481/fonte-gamemax-gx700-700w-80-plus-gold-pfc-ativo-black-gx700wbkpss7710br
  
 Gabinete Gamer Ninja Clear, Cube, Mid Tower, Vidro Temperado, M-ATX, Black, Sem Fonte, Com 3 Fans ARGB
 https://www.terabyteshop.com.br/produto/29732/gabinete-gamer-ninja-clear-cube-mid-tower-vidro-temperado-m-atx-black-sem-fonte-com-3-fans-argb-gn-cs-clmab3f?srsltid=AfmBOop4Jpt5BWwHhyoxQYuSArf7e6XS-xw6pptaBb2PbTr5dg_RmEtF
  
-total: 6.419,28
+total:R$ 6.428,29
+
  
 ##pc pra jogo modo história quadhd
  
