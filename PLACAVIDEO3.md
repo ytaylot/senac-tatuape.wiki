@@ -157,3 +157,30 @@ psu= fonte
 quanto maior a voltagem menos barulho (110/220)
 ripple= barulho
 
+
+# atividade
+
+gabinete mancer cv450 tower 
+https://shopee.com.br/Gabinete-Gamer-Mancer-CV450-Mini-Tower-Lateral-de-Vidro-Preto-MCR-CV450-BK-i.627750190.22898984823
+
+processador amd ryzen 5 5600gt 6-12 threads 3,6ghz-4,6ghz cooler wraith stealth
+https://www.terabyteshop.com.br/produto/27314/processador-amd-ryzen-5-5600gt-36ghz-46ghz-turbo-6-cores-12-threads-cooler-wraith-stealth-am4-100-100001488box
+
+memoria ddr4 xpg gaming 16gm 3200mhz cl16
+https://www.terabyteshop.com.br/produto/25637/memoria-ddr4-xpg-gammix-d35-16gb-3200mhz-black-ax4u320016g16a-sbkd35
+
+ssd sandisk plus 1tb m.2 
+https://www.terabyteshop.com.br/produto/27405/ssd-sandisk-plus-1tb-m2-nvme-pcie-30-leitura-3200mbs-e-gravacao-2500mbs-sdssda3n-1t00-g
+
+fonte duex 500fse 500w 80plus bronze
+https://www.terabyteshop.com.br/produto/22872/fonte-duex-500fse-500w-80-plus-bronze-pfc-ativo-dx-500fse
+
+Kit Fan com 5 Unidades Gamdias Aeolus, RGB 120mm, Com Controladora, M2-1205R
+https://www.terabyteshop.com.br/produto/12946/kit-fan-com-5-unidades-gamdias-aelous-argb-120mm-m2-1205r
+
+Cooler Para Processador SuperFrame SuperFlow 450, ARGB, 120mm, Intel/AMD, Preto, SF-AC-404HB2FIAA
+https://www.terabyteshop.com.br/produto/33417/cooler-para-processador-superframe-superflow-450-argb-120mm-intelamd-preto-sf-ac-404hb2fiaa
+
+total 3.341,31
+
+
