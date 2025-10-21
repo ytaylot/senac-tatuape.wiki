@@ -185,6 +185,27 @@ total 3.341,31
 
 
 #ordfem de serviço
+
 os= oderm de serviço
+
 documentação do serviço
+
 anotar TUDO na os
+
+fazer checklist
+
+TE= tentativa e erro
+
+orçamento tem dois tipos: peça - mão de obra
+
+serviço
+
+fecjar a os
+
+
+
+itil
+
+digi system- serviço de suporte tecnico
+nota fiscal
+
