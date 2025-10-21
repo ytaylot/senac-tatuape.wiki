@@ -184,3 +184,7 @@ https://www.terabyteshop.com.br/produto/33417/cooler-para-processador-superframe
 total 3.341,31
 
 
+#ordfem de serviço
+os= oderm de serviço
+documentação do serviço
+anotar TUDO na os
